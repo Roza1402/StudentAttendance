@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@400&display=swap');
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f7fa;
+  font-family: 'Alegreya Sans SC', sans-serif;
+}
+
+.form {
+  width: 550px;
+  height: 625px;
+  padding: 20px 35px 30px 35px;
+  background: #ffffff;
+  border-radius: 28px;
+  border: 1px solid #cccccc;
+  box-shadow: -15px 13px 59.2px rgba(0, 59, 114, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  filter: drop-shadow(0px 0px 23.2px #ff8838);
+}
+
+.logo svg {
+  display: block;
+}
+
+.header {
+  text-align: center;
+}
+
+.title {
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: #003b72;
+  margin: 0;
+}
+
+.subtitle {
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #babebf;
+  margin: 0;
+}
+
+.field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #003b72;
+}
+
+.input {
+  width: 100%;
+  height: 60px;
+  padding: 4px 18px;
+  background: #e1eaef;
+  border: none;
+  border-radius: 100px;
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #003b72;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #ffffff;
+}
+
+.input:focus {
+  outline: 2px solid #bfedff;
+}
+
+.button {
+  width: 100%;
+  height: 60px;
+  background: #bfedff;
+  border: none;
+  border-radius: 100px;
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #003b72;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button:hover {
+  background: #a8d9ee;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
