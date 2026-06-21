@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@400&display=swap');
+
+.button {
+  height: 60px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 100px;
+  font-family: 'Alegreya Sans SC', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Основная кнопка (синяя) */
+.primary {
+  background: #BFEDFF;
+  color: #003B72;
+}
+
+.primary:hover:not(:disabled) {
+  background: #A8D9EE;
+}
+
+.primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.primary:disabled {
+  background: #E1EAEF;
+  color: #BABEBF;
+  cursor: not-allowed;
+}
+
+/* Вторичная кнопка (для отмены/назад) */
+.secondary {
+  background: #F5F7FA;
+  color: #003B72;
+  border: 1px solid #CCCCCC;
+}
+
+.secondary:hover:not(:disabled) {
+  background: #E8ECF0;
+}
+
+.secondary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.secondary:disabled {
+  background: #F5F7FA;
+  color: #BABEBF;
+  border-color: #DEE2E6;
+  cursor: not-allowed;
+}
+
+/* Кнопка опасности (красная) */
+.danger {
+  background: #E74C3C;
+  color: #FFFFFF;
+}
+
+.danger:hover:not(:disabled) {
+  background: #C0392B;
+}
+
+.danger:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.danger:disabled {
+  background: #E1EAEF;
+  color: #BABEBF;
+  cursor: not-allowed;
+}
